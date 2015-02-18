@@ -1,4 +1,4 @@
-Knight Sequences
+# Knight Sequences
 
 Pictured below is a keypad:
 
